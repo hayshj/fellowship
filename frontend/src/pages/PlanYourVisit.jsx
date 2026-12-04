@@ -30,7 +30,7 @@ function PlanYourVisit() {
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-200 to-amber-100 pr-2">VISIT</span>
           </h1>
           <p className="text-lg md:text-xl text-gray-200 max-w-xl leading-relaxed mb-10">
-            We’re excited to welcome you to Fellowship Church. We want to make your first visit as smooth and enjoyable as possible.
+            We’re excited to welcome you to Fellowship Church. Join us Sundays at 9:30 AM or 11:00 AM. We want to make your first visit as smooth and enjoyable as possible.
           </p>
           <button
             className="px-8 py-4 bg-white text-black font-bold uppercase tracking-wider rounded-full hover:bg-neutral-200 transition-all transform hover:scale-105 w-fit flex items-center gap-2"
@@ -56,9 +56,9 @@ function PlanYourVisit() {
               <div className="w-14 h-14 bg-orange-100 rounded-full flex items-center justify-center mb-6 text-orange-600 group-hover:scale-110 transition-transform">
                 <Music className="w-7 h-7" />
               </div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">Worship Service</h3>
+              <h3 className="text-2xl font-bold text-gray-900 mb-4">Worship Services</h3>
               <p className="text-gray-600 leading-relaxed">
-                Our weekly worship service starts at <strong>11am</strong>. It’s a relaxed atmosphere with authentic worship and practical teaching.
+                Our weekly worship services start at <strong>9:30 AM &amp; 11:00 AM</strong>. It’s a relaxed atmosphere with authentic worship and practical teaching.
               </p>
             </div>
 
@@ -90,7 +90,7 @@ function PlanYourVisit() {
             <div className="relative z-10">
               <h3 className="text-2xl font-bold mb-4">Student Ministry (6th - 12th Grade)</h3>
               <p className="text-gray-300 max-w-2xl mx-auto leading-relaxed mb-6">
-                Students attend the 11am worship service on Sundays. Many also volunteer in our ministries.
+                Students join us for worship on Sundays at 9:30 AM or 11:00 AM. Many also volunteer in our ministries.
                 We have special mid-week services just for them!
               </p>
               <a href="/students" className="inline-block border-b border-orange-500 text-orange-400 font-bold tracking-wide uppercase hover:text-white hover:border-white transition-colors pb-1">Learn More About Students</a>
@@ -136,7 +136,7 @@ function PlanYourVisit() {
             JOIN US RELAXED
           </h2>
           <p className="text-xl text-gray-300">
-            Can’t make it in person? No problem.
+            Can’t make it in person? Watch our 11:00 AM Sunday service online.
           </p>
           <button
             className="px-8 py-4 border-2 border-white text-white font-bold uppercase tracking-wider rounded-full hover:bg-white hover:text-black transition-all"

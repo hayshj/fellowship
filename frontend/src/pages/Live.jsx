@@ -155,7 +155,7 @@ function Live() {
                                     <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 to-purple-300 pr-2">STREAM</span>
                                 </h1>
                                 <p className="text-lg md:text-xl text-gray-400 max-w-xl mx-auto leading-relaxed font-light">
-                                    Join us every Sunday at <span className="text-white font-semibold">10:55 AM CST</span> for our live worship service.
+                                    Watch our <span className="text-white font-semibold">11:00 AM Sunday service</span> live online. The stream begins at 10:55 AM Central.
                                 </p>
                             </div>
 

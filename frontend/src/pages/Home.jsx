@@ -97,6 +97,9 @@ function Home2() {
             <h1 className="text-5xl md:text-7xl lg:text-9xl font-black text-white tracking-tighter drop-shadow-2xl">
               FELLOWSHIP<br /><span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-200 to-amber-100 pr-2">CHURCH</span>
             </h1>
+            <p className="text-lg md:text-xl font-semibold text-white">
+              Sundays at 9:30 AM &amp; 11:00 AM
+            </p>
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6 pt-8">
@@ -140,7 +143,7 @@ function Home2() {
                 </div>
                 <h3 className="text-3xl font-bold text-white mb-2">Sunday Services</h3>
                 <p className="text-gray-300 mb-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 line-clamp-2">
-                  Join us every Sunday at 11AM for worship, teaching, and community.
+                  Join us every Sunday at 9:30 AM &amp; 11:00 AM for worship, teaching, and community.
                 </p>
                 <span className="text-orange-300 font-bold tracking-wide text-sm uppercase flex items-center gap-2">Learn More <ArrowRight className="w-4 h-4" /></span>
               </div>
@@ -192,7 +195,7 @@ function Home2() {
             <div className="max-w-xl z-10">
               <h2 className="text-5xl lg:text-7xl font-black mb-6 leading-none">JOIN US<br /><span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500 pr-2">ONLINE</span></h2>
               <p className="text-xl text-gray-400 mb-10 leading-relaxed">
-                Can’t make it in person? No problem. Experience our Sunday services live from anywhere in the world.
+                Can’t make it in person? No problem. Experience our 11:00 AM Sunday service live from anywhere in the world.
               </p>
               <button
                 className="group flex items-center gap-4 text-xl font-bold border-b-2 border-white pb-2 hover:text-blue-400 hover:border-blue-400 transition-all"

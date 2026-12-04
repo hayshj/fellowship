@@ -41,6 +41,10 @@ function Footer() {
           <h4 className="text-white font-bold uppercase tracking-widest text-sm mb-6">Visit Us</h4>
           <ul className="space-y-4 text-sm">
             <li className="flex flex-col">
+              <span className="font-semibold text-white">Sunday Services</span>
+              <span>9:30 AM &amp; 11:00 AM</span>
+            </li>
+            <li className="flex flex-col">
               <span className="font-semibold text-white">Royse City Campus</span>
               <span>900 Pullen St</span>
               <span>Royse City, TX 75189</span>
