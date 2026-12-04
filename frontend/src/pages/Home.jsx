@@ -97,9 +97,6 @@ function Home2() {
             <h1 className="text-5xl md:text-7xl lg:text-9xl font-black text-white tracking-tighter drop-shadow-2xl">
               FELLOWSHIP<br /><span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-200 to-amber-100 pr-2">CHURCH</span>
             </h1>
-            <p className="text-lg md:text-xl font-semibold text-white">
-              Sundays at 9:30 AM &amp; 11:00 AM
-            </p>
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6 pt-8">
