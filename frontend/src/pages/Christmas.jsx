@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowDown, ArrowUpRight, MapPin } from 'lucide-react';
 import HomeNavbar from '../components/HomeNavbar';
-import Cassette from '../assets/christmas-music-cassette.gif';
+import Cassette from '../assets/christmas-music-cassette.png';
 import './Christmas.css';
 
 export default function Christmas() {
@@ -21,7 +21,7 @@ export default function Christmas() {
           <div className="christmas-hero-content">
             <p className="christmas-eyebrow">You’re invited · December 6–24</p>
             <h1>CHRISTMAS <span><small>AT</small> FELLOWSHIP</span></h1>
-            <img className="christmas-cassette" src={Cassette} alt="Behind the Music — December 6–24" width="604" height="386" />
+            <img className="christmas-cassette" src={Cassette} alt="Behind the Music — December 6–24" width="750" height="750" />
             <p className="christmas-hero-caption">Songs we know. Truth we need.</p>
             <div className="christmas-actions">
               <a href="#christmas-services" className="christmas-button">Find a service <ArrowDown size={17} /></a>

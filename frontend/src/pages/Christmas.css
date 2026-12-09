@@ -17,7 +17,7 @@
 .christmas-hero h1 small { color: var(--christmas-cream); font-size: .4em; font-style: normal; letter-spacing: -.02em; }
 .christmas-side-note { position: absolute; left: 30px; top: 50%; writing-mode: vertical-rl; transform: translateY(-40%) rotate(180deg); text-transform: uppercase; font-size: 15px; font-weight: 800; }
 .christmas-side-note-right { left: auto; right: 30px; }
-.christmas-cassette { display: block; width: 78%; height: auto; margin: 32px auto 40px; }
+.christmas-cassette { display: block; width: 78%; height: auto; margin: 32px auto 40px; aspect-ratio: 604 / 386; object-fit: cover; }
 .christmas-hero-caption { font-size: 12px; text-transform: uppercase; letter-spacing: .14em; font-weight: 800; margin-bottom: 25px; }
 .christmas-actions { display: flex; justify-content: center; gap: 30px; align-items: center; flex-wrap: wrap; }
 .christmas-button { display: inline-flex; justify-content: center; align-items: center; gap: 25px; padding: 17px 25px; background: var(--christmas-cream); color: var(--christmas-green); text-transform: uppercase; font-size: 11px; font-weight: 800; letter-spacing: .08em; transition: background .2s, transform .2s; }
