@@ -43,6 +43,7 @@ export default function Christmas() {
             <p className="christmas-hero-caption">Songs we know. Truth we need.</p>
             <div className="christmas-actions">
               <a href="#christmas-services" className="christmas-button">Find a service <ArrowDown size={17} /></a>
+              <Link to="/christmasmusic" className="christmas-text-link">Listen to the playlists <ArrowUpRight size={18} /></Link>
               <Link to="/plan-your-visit" className="christmas-text-link">Plan your visit <ArrowUpRight size={18} /></Link>
             </div>
           </div>

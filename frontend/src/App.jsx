@@ -19,6 +19,7 @@ import Midweek from './pages/Midweek';
 import Give from './pages/Give';
 import Easter from './pages/Easter';
 import Christmas from './pages/Christmas';
+import ChristmasMusic from './pages/ChristmasMusic';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import NotFound from './pages/NotFound';
 import AdminLogin from './pages/AdminLogin';
@@ -30,6 +31,7 @@ import ScrollToTop from './components/ScrollToTop';
 function App() {
   const location = useLocation();
   const isAdminRoute = location.pathname.startsWith('/admin');
+  const isChristmasMusicRoute = /^\/christmasmusic\/?$/i.test(location.pathname);
 
   useEffect(() => {
     if (posthogEnabled) {
@@ -58,6 +60,7 @@ function App() {
         <Route path="/give" element={<Give />} />
         <Route path="/easter" element={<Easter />} />
         <Route path="/christmas" element={<Christmas />} />
+        <Route path="/christmasmusic" element={<ChristmasMusic />} />
         <Route path="/privacy" element={<PrivacyPolicy />} />
 
         {/* Admin routes */}
@@ -67,7 +70,7 @@ function App() {
         {/* Catch-all route for 404 */}
         <Route path="*" element={<NotFound />} />
       </Routes>
-      {!isAdminRoute && <Footer />}
+      {!isAdminRoute && !isChristmasMusicRoute && <Footer />}
     </>
   )
 }
