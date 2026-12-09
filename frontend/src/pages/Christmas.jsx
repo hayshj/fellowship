@@ -2,26 +2,8 @@ import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowDown, ArrowUpRight, MapPin } from 'lucide-react';
 import HomeNavbar from '../components/HomeNavbar';
+import Cassette from '../assets/christmas-music-cassette.gif';
 import './Christmas.css';
-
-function Cassette() {
-  return (
-    <div className="christmas-cassette" aria-hidden="true">
-      <i className="cassette-screw screw-one" /><i className="cassette-screw screw-two" />
-      <div className="cassette-label">
-        <span className="cassette-handwriting">Behind the music</span>
-        <div className="cassette-tape">
-          <span className="cassette-reel" />
-          <span className="cassette-window"><i /></span>
-          <span className="cassette-reel" />
-        </div>
-        <div className="cassette-label-bottom"><span>DECEMBER 6–24</span><small>SIDE A<br />FELLOWSHIP</small></div>
-      </div>
-      <div className="cassette-base"><i /><i /><i /></div>
-      <i className="cassette-screw screw-three" /><i className="cassette-screw screw-four" />
-    </div>
-  );
-}
 
 export default function Christmas() {
   useEffect(() => {
@@ -39,7 +21,7 @@ export default function Christmas() {
           <div className="christmas-hero-content">
             <p className="christmas-eyebrow">You’re invited · December 6–24</p>
             <h1>CHRISTMAS <span><small>AT</small> FELLOWSHIP</span></h1>
-            <Cassette />
+            <img className="christmas-cassette" src={Cassette} alt="Behind the Music — December 6–24" width="604" height="386" />
             <p className="christmas-hero-caption">Songs we know. Truth we need.</p>
             <div className="christmas-actions">
               <a href="#christmas-services" className="christmas-button">Find a service <ArrowDown size={17} /></a>

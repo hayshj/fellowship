@@ -5,6 +5,7 @@ import SpotifyIcon from '../assets/icons/spotify.svg';
 import YoutubeIcon from '../assets/icons/youtube.svg';
 import AppleMusicIcon from '../assets/icons/applemusic.svg';
 import Logo from '../assets/FC-Logo-Resized-300x76.png';
+import Cassette from '../assets/christmas-music-cassette.gif';
 import './ChristmasMusic.css';
 
 const playlists = [
@@ -40,7 +41,9 @@ export default function ChristmasMusic() {
             <img src={Logo} alt="Fellowship Church" className="christmas-music-logo" />
           </Link>
           <p className="christmas-music-eyebrow">Christmas at Fellowship</p>
-          <h1>Behind the Music</h1>
+          <h1 className="christmas-music-title">
+            <img src={Cassette} alt="Behind the Music — December 6–24" width="604" height="386" />
+          </h1>
           <p>Listen to the songs from our Christmas series.</p>
         </header>
         <nav className="christmas-music-links" aria-label="Christmas playlists">
